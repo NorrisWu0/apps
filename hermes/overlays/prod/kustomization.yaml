@@ -7,5 +7,5 @@ resources:
 
 images:
   - name: nousresearch/hermes-agent
-    newTag: v2026.7.30
-    digest: sha256:b869e64d6496d4763d5e4fb675b5f504cb23b0e35ec9b790481a56118602b10f
+    newTag: v0.23.6
+    digest: sha256:0baca7f8fc79c3cac0b06d3537e8d2e98b5ee1283f2d7d73a763d42cabfa579b
